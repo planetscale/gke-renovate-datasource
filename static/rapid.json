@@ -1,6 +1,134 @@
 {
   "releases": [
     {
+      "version": "1.34.13-gke.1419000",
+      "releaseTimestamp": "2026-12-16T00:00:00-08:00"
+    },
+    {
+      "version": "1.35.12-gke.1052000",
+      "releaseTimestamp": "2026-12-16T00:00:00-08:00"
+    },
+    {
+      "version": "1.36.8-gke.1088000",
+      "releaseTimestamp": "2026-12-16T00:00:00-08:00"
+    },
+    {
+      "version": "1.37.4-gke.1117000",
+      "releaseTimestamp": "2026-12-16T00:00:00-08:00"
+    },
+    {
+      "version": "1.34.13-gke.1334000",
+      "releaseTimestamp": "2026-12-10T00:00:00-08:00"
+    },
+    {
+      "version": "1.35.11-gke.1143000",
+      "releaseTimestamp": "2026-12-10T00:00:00-08:00"
+    },
+    {
+      "version": "1.36.6-gke.1558000",
+      "releaseTimestamp": "2026-12-10T00:00:00-08:00"
+    },
+    {
+      "version": "1.37.3-gke.1303000",
+      "releaseTimestamp": "2026-12-10T00:00:00-08:00"
+    },
+    {
+      "version": "1.34.13-gke.1250000",
+      "releaseTimestamp": "2026-12-08T00:00:00-08:00"
+    },
+    {
+      "version": "1.34.13-gke.1260000",
+      "releaseTimestamp": "2026-12-08T00:00:00-08:00"
+    },
+    {
+      "version": "1.35.11-gke.1059000",
+      "releaseTimestamp": "2026-12-08T00:00:00-08:00"
+    },
+    {
+      "version": "1.36.6-gke.1391000",
+      "releaseTimestamp": "2026-12-08T00:00:00-08:00"
+    },
+    {
+      "version": "1.36.6-gke.1403000",
+      "releaseTimestamp": "2026-12-08T00:00:00-08:00"
+    },
+    {
+      "version": "1.37.3-gke.1040000",
+      "releaseTimestamp": "2026-12-08T00:00:00-08:00"
+    },
+    {
+      "version": "1.37.3-gke.1094000",
+      "releaseTimestamp": "2026-12-08T00:00:00-08:00"
+    },
+    {
+      "version": "1.34.12-gke.1539001",
+      "releaseTimestamp": "2026-12-03T00:00:00-08:00"
+    },
+    {
+      "version": "1.34.12-gke.1698001",
+      "releaseTimestamp": "2026-12-03T00:00:00-08:00"
+    },
+    {
+      "version": "1.34.12-gke.1776001",
+      "releaseTimestamp": "2026-12-03T00:00:00-08:00"
+    },
+    {
+      "version": "1.34.13-gke.1125000",
+      "releaseTimestamp": "2026-12-03T00:00:00-08:00"
+    },
+    {
+      "version": "1.35.9-gke.1505001",
+      "releaseTimestamp": "2026-12-03T00:00:00-08:00"
+    },
+    {
+      "version": "1.35.9-gke.1673001",
+      "releaseTimestamp": "2026-12-03T00:00:00-08:00"
+    },
+    {
+      "version": "1.35.10-gke.1204000",
+      "releaseTimestamp": "2026-12-03T00:00:00-08:00"
+    },
+    {
+      "version": "1.36.5-gke.1982002",
+      "releaseTimestamp": "2026-12-03T00:00:00-08:00"
+    },
+    {
+      "version": "1.36.5-gke.2262002",
+      "releaseTimestamp": "2026-12-03T00:00:00-08:00"
+    },
+    {
+      "version": "1.36.5-gke.2370002",
+      "releaseTimestamp": "2026-12-03T00:00:00-08:00"
+    },
+    {
+      "version": "1.36.6-gke.1258000",
+      "releaseTimestamp": "2026-12-03T00:00:00-08:00"
+    },
+    {
+      "version": "1.37.1-gke.2097002",
+      "releaseTimestamp": "2026-12-03T00:00:00-08:00"
+    },
+    {
+      "version": "1.37.2-gke.1803000",
+      "releaseTimestamp": "2026-12-03T00:00:00-08:00"
+    },
+    {
+      "version": "1.34.13-gke.1051000",
+      "releaseTimestamp": "2026-11-23T00:00:00-08:00"
+    },
+    {
+      "version": "1.35.10-gke.1122000",
+      "releaseTimestamp": "2026-11-23T00:00:00-08:00"
+    },
+    {
+      "version": "1.36.6-gke.1146000",
+      "releaseTimestamp": "2026-11-23T00:00:00-08:00"
+    },
+    {
+      "version": "1.37.2-gke.1606000",
+      "releaseTimestamp": "2026-11-23T00:00:00-08:00"
+    },
+    {
       "version": "1.34.12-gke.1776000",
       "releaseTimestamp": "2026-11-13T00:00:00-08:00"
     },
@@ -431,90 +559,6 @@
     {
       "version": "1.36.0-gke.2459000",
       "releaseTimestamp": "2026-05-27T00:00:00-07:00"
-    },
-    {
-      "version": "1.33.12-gke.1000000",
-      "releaseTimestamp": "2026-05-21T00:00:00-07:00"
-    },
-    {
-      "version": "1.34.8-gke.1000000",
-      "releaseTimestamp": "2026-05-21T00:00:00-07:00"
-    },
-    {
-      "version": "1.35.5-gke.1000000",
-      "releaseTimestamp": "2026-05-21T00:00:00-07:00"
-    },
-    {
-      "version": "1.36.0-gke.2253000",
-      "releaseTimestamp": "2026-05-21T00:00:00-07:00"
-    },
-    {
-      "version": "1.33.11-gke.1197000",
-      "releaseTimestamp": "2026-05-13T00:00:00-07:00"
-    },
-    {
-      "version": "1.34.7-gke.1499000",
-      "releaseTimestamp": "2026-05-13T00:00:00-07:00"
-    },
-    {
-      "version": "1.35.3-gke.2190000",
-      "releaseTimestamp": "2026-05-13T00:00:00-07:00"
-    },
-    {
-      "version": "1.36.0-gke.1759000",
-      "releaseTimestamp": "2026-05-13T00:00:00-07:00"
-    },
-    {
-      "version": "1.33.11-gke.1137000",
-      "releaseTimestamp": "2026-05-06T00:00:00-07:00"
-    },
-    {
-      "version": "1.34.7-gke.1321000",
-      "releaseTimestamp": "2026-05-06T00:00:00-07:00"
-    },
-    {
-      "version": "1.35.3-gke.1993000",
-      "releaseTimestamp": "2026-05-06T00:00:00-07:00"
-    },
-    {
-      "version": "1.36.0-gke.1575000",
-      "releaseTimestamp": "2026-05-06T00:00:00-07:00"
-    },
-    {
-      "version": "1.32.13-gke.1407000",
-      "releaseTimestamp": "2026-04-29T00:00:00-07:00"
-    },
-    {
-      "version": "1.33.11-gke.1074000",
-      "releaseTimestamp": "2026-04-29T00:00:00-07:00"
-    },
-    {
-      "version": "1.34.7-gke.1055000",
-      "releaseTimestamp": "2026-04-29T00:00:00-07:00"
-    },
-    {
-      "version": "1.35.3-gke.1737000",
-      "releaseTimestamp": "2026-04-29T00:00:00-07:00"
-    },
-    {
-      "version": "1.36.0-gke.1379000",
-      "releaseTimestamp": "2026-04-29T00:00:00-07:00"
-    },
-    {
-      "version": "1.32.13-gke.1362000",
-      "releaseTimestamp": "2026-04-22T00:00:00-07:00"
-    },
-    {
-      "version": "1.33.11-gke.1013000",
-      "releaseTimestamp": "2026-04-22T00:00:00-07:00"
-    },
-    {
-      "version": "1.34.6-gke.1307000",
-      "releaseTimestamp": "2026-04-22T00:00:00-07:00"
-    },
-    {
-      "version": "1.35.3-gke.1522000",
-      "releaseTimestamp": "2026-04-22T00:00:00-07:00"
     }
   ]
 }
